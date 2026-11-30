@@ -124,7 +124,8 @@ sequence:
             }}
         sequence:
         - condition:      template
-          value_template: '{{ repeat.item.value_template }}'
+          value_template: '{{ not repeat.item.value_template }}'
+        - stop: ''
       # 2) Action with target & data
       - conditions:
         - condition: template
